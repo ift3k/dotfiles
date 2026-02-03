@@ -1,0 +1,71 @@
+2025-12-23 17:39:38.265 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:39:38.265 [info] cancelled
+2025-12-23 17:39:38.391 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2025-12-23 17:39:38.392 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2025-12-23 17:39:38.398 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 17:39:38.399 [info] read schema from vscode: vscode://schemas/token-styling
+2025-12-23 17:39:38.399 [info] read schema from vscode: vscode://schemas/textmate-colors
+2025-12-23 17:39:38.400 [info] read schema from vscode: vscode://schemas/workbench-colors
+2025-12-23 17:39:39.411 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:39:39.413 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:39:43.384 [info] schema change detected vscode://schemas/launch
+2025-12-23 17:39:43.385 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:39:43.450 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 17:42:26.862 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:42:26.864 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:42:44.163 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:42:44.164 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:42:46.901 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:42:46.902 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:44:44.319 [info] schema change detected vscode://schemas/ignoredSettings
+2025-12-23 17:44:44.332 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:44:44.423 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:44:44.450 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2025-12-23 17:44:44.451 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2025-12-23 17:44:44.454 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 17:44:44.466 [info] read schema from vscode: vscode://schemas/token-styling
+2025-12-23 17:44:44.467 [info] read schema from vscode: vscode://schemas/textmate-colors
+2025-12-23 17:44:44.467 [info] read schema from vscode: vscode://schemas/workbench-colors
+2025-12-23 17:44:44.605 [info] cancelled
+2025-12-23 17:44:44.607 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:44:45.104 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:44:45.106 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:44:56.110 [info] schema change detected vscode://schemas/launch
+2025-12-23 17:44:56.111 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:44:56.182 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 17:44:57.526 [info] schema change detected vscode://schemas/launch
+2025-12-23 17:44:57.527 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:44:57.617 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 17:45:23.091 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:45:23.093 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:45:27.743 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 17:45:27.744 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:45:39.441 [info] schema change detected vscode://schemas/launch
+2025-12-23 17:45:39.442 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 17:45:39.443 [info] schema change detected vscode://schemas/launch
+2025-12-23 17:45:39.507 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 18:31:06.029 [info] schema change detected vscode://schemas/ignoredSettings
+2025-12-23 18:31:06.042 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 18:31:06.197 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2025-12-23 18:31:06.198 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2025-12-23 18:31:06.201 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 18:31:06.202 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 18:31:06.204 [info] read schema from vscode: vscode://schemas/token-styling
+2025-12-23 18:31:06.204 [info] read schema from vscode: vscode://schemas/textmate-colors
+2025-12-23 18:31:06.204 [info] read schema from vscode: vscode://schemas/workbench-colors
+2025-12-23 18:31:06.330 [info] cancelled
+2025-12-23 18:31:06.332 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 18:31:06.480 [info] schema change detected vscode://schemas/workbench-colors
+2025-12-23 18:31:06.481 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 18:31:06.538 [info] read schema from vscode: vscode://schemas/workbench-colors
+2025-12-23 18:31:06.818 [info] schema change detected vscode://schemas/settings/user
+2025-12-23 18:31:06.819 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 18:31:13.148 [info] schema change detected vscode://schemas/launch
+2025-12-23 18:31:13.149 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 18:31:13.210 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 18:31:14.417 [info] schema change detected vscode://schemas/launch
+2025-12-23 18:31:14.418 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 18:31:14.560 [info] read schema from vscode: vscode://schemas/launch
+2025-12-23 19:51:26.376 [info] schema change detected vscode://schemas/launch
+2025-12-23 19:51:26.377 [info] read schema from vscode: vscode://schemas/settings/user
+2025-12-23 19:51:26.462 [info] read schema from vscode: vscode://schemas/launch

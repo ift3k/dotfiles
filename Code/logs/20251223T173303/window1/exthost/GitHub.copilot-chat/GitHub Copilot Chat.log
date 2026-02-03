@@ -1,0 +1,76 @@
+2025-12-23 17:33:05.253 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-23 17:33:05.253 [error] Copilot extension not found
+2025-12-23 17:33:05.253 [info] Creating node-pty shim: source=/usr/share/code/resources/app/node_modules/node-pty/build/Release, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-23 17:33:05.253 [info] Creating ripgrep shim: source=/usr/share/code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-23 17:33:05.253 [info] Found 1 entries to copy: pty.node
+2025-12-23 17:33:05.253 [info] Found 1 entries to copy: rg
+2025-12-23 17:33:05.253 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-23 17:33:05.253 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-23 17:33:05.253 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-23 17:33:05.253 [info] Logged in as ift3k
+2025-12-23 17:33:05.253 [info] Using the Electron fetcher.
+2025-12-23 17:33:05.965 [info] Got Copilot token for ift3k
+2025-12-23 17:33:05.966 [info] Copilot Chat: 0.35.2, VS Code: 1.107.1
+2025-12-23 17:33:05.974 [info] activationBlocker from 'languageModelAccess' took for 964ms
+2025-12-23 17:33:06.003 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-23 17:33:06.003 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-23 17:33:06.014 [info] Registering default platform agent...
+2025-12-23 17:33:06.015 [info] [code-referencing] Public code references are enabled.
+2025-12-23 17:33:06.015 [info] activationBlocker from 'conversationFeature' took for 1011ms
+2025-12-23 17:33:06.015 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-23 17:33:06.017 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-23 17:33:06.052 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-23 17:33:06.841 [info] Fetched model metadata in 1821ms a79656b1-3673-4c9c-9104-615f113f7ac7
+2025-12-23 17:33:07.121 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-23 17:33:07.121 [info] ccreq:a550df4c.copilotmd | markdown
+2025-12-23 17:34:18.336 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-23 17:34:18.336 [error] Copilot extension not found
+2025-12-23 17:34:18.336 [info] Creating node-pty shim: source=/usr/share/code/resources/app/node_modules/node-pty/build/Release, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-23 17:34:18.336 [info] Creating ripgrep shim: source=/usr/share/code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-23 17:34:18.336 [info] Found 1 entries to copy: pty.node
+2025-12-23 17:34:18.336 [info] Found 1 entries to copy: rg
+2025-12-23 17:34:18.352 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-23 17:34:18.352 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-23 17:34:18.352 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-23 17:34:18.372 [info] Logged in as ift3k
+2025-12-23 17:34:18.376 [info] Using the Electron fetcher.
+2025-12-23 17:34:19.016 [info] Got Copilot token for ift3k
+2025-12-23 17:34:19.016 [info] Copilot Chat: 0.35.2, VS Code: 1.107.1
+2025-12-23 17:34:19.024 [info] activationBlocker from 'languageModelAccess' took for 921ms
+2025-12-23 17:34:19.061 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-23 17:34:19.061 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-23 17:34:19.073 [info] Registering default platform agent...
+2025-12-23 17:34:19.074 [info] [code-referencing] Public code references are enabled.
+2025-12-23 17:34:19.074 [info] activationBlocker from 'conversationFeature' took for 977ms
+2025-12-23 17:34:19.113 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-23 17:34:19.316 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-23 17:34:19.318 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-23 17:34:19.442 [info] Fetched model metadata in 1329ms 5a974895-9dc8-442b-9cc9-918c4aed826a
+2025-12-23 17:34:19.443 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-23 17:34:19.444 [info] ccreq:4941e320.copilotmd | markdown
+2025-12-23 17:35:25.162 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-23 17:35:25.162 [error] Copilot extension not found
+2025-12-23 17:35:25.162 [info] Creating node-pty shim: source=/usr/share/code/resources/app/node_modules/node-pty/build/Release, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-23 17:35:25.162 [info] Creating ripgrep shim: source=/usr/share/code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-23 17:35:25.162 [info] Found 1 entries to copy: pty.node
+2025-12-23 17:35:25.162 [info] Found 1 entries to copy: rg
+2025-12-23 17:35:25.177 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-23 17:35:25.177 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-23 17:35:25.177 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-23 17:35:25.186 [info] Logged in as ift3k
+2025-12-23 17:35:25.189 [info] Using the Electron fetcher.
+2025-12-23 17:35:25.191 [error] Error getting a session: Canceled: Canceled
+2025-12-23 17:35:26.276 [info] Got Copilot token for ift3k
+2025-12-23 17:35:26.276 [info] Copilot Chat: 0.35.2, VS Code: 1.107.1
+2025-12-23 17:35:26.283 [info] activationBlocker from 'languageModelAccess' took for 1222ms
+2025-12-23 17:35:26.312 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-23 17:35:26.312 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-23 17:35:26.323 [info] Registering default platform agent...
+2025-12-23 17:35:26.324 [info] [code-referencing] Public code references are enabled.
+2025-12-23 17:35:26.324 [info] activationBlocker from 'conversationFeature' took for 1269ms
+2025-12-23 17:35:26.337 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-23 17:35:26.338 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-23 17:35:26.362 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-23 17:35:26.581 [info] Fetched model metadata in 1511ms 9cdf0867-7c2c-4864-8148-0ec6198c62bf
+2025-12-23 17:35:26.583 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-23 17:35:26.583 [info] ccreq:d713ea3b.copilotmd | markdown

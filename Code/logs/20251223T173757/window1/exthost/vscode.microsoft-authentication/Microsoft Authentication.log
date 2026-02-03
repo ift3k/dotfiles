@@ -1,0 +1,33 @@
+2025-12-23 17:37:59.505 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2025-12-23 17:37:59.515 [info] [getSessions] [all] starting
+2025-12-23 17:37:59.515 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:37:59.515 [info] [getSessions] [all] starting
+2025-12-23 17:37:59.515 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:37:59.515 [info] [getSessions] [all] starting
+2025-12-23 17:37:59.515 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:37:59.516 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-23 17:37:59.516 [info] [aebc6443-996d-45c2-90f0-388ff96faa56] Native Broker enabled: false
+2025-12-23 17:37:59.517 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-23 17:38:00.209 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-23 17:38:00.209 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-23 17:38:00.342 [info] [getSessions] [all] starting
+2025-12-23 17:38:00.342 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:38:00.458 [info] [getSessions] [all] starting
+2025-12-23 17:38:00.458 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:38:00.584 [info] [getSessions] [all] starting
+2025-12-23 17:38:00.584 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:38:02.541 [info] [getSessions] [all] starting
+2025-12-23 17:38:02.541 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:38:02.546 [info] [getSessions] [all] starting
+2025-12-23 17:38:02.546 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:40:38.003 [info] [getSessions] [all] starting
+2025-12-23 17:40:38.003 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 17:44:44.521 [info] [getSessions] [all] starting
+2025-12-23 17:44:44.521 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 18:31:06.324 [info] [getSessions] [all] starting
+2025-12-23 18:31:06.324 [info] [getSessions] [all] returned 0 session(s)
+2025-12-23 18:33:01.697 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-23 18:33:01.697 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-23 19:28:03.696 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] starting
+2025-12-23 19:28:03.696 [info] [getSessions] [499b84ac-1321-427f-aa17-267ca6975798/.default offline_access] returned 0 session(s)
+2025-12-23 19:51:28.747 [info] Microsoft Authentication is deactivating...

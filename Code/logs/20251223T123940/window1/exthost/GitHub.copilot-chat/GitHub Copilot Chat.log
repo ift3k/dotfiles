@@ -1,0 +1,25 @@
+2025-12-23 12:39:42.944 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-23 12:39:42.944 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-23 12:39:42.944 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-23 12:39:42.944 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-23 12:39:42.966 [info] Logged in as ift3k
+2025-12-23 12:39:42.971 [info] Using the Electron fetcher.
+2025-12-23 12:39:43.175 [error] Copilot extension not found
+2025-12-23 12:39:43.180 [info] Creating node-pty shim: source=/usr/share/code/resources/app/node_modules/node-pty/build/Release, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/prebuilds/linux-x64
+2025-12-23 12:39:43.180 [info] Creating ripgrep shim: source=/usr/share/code/resources/app/node_modules/@vscode/ripgrep/bin, dest=/home/kali/.vscode/extensions/github.copilot-chat-0.35.2/node_modules/@github/copilot/sdk/ripgrep/bin/linux-x64
+2025-12-23 12:39:43.184 [info] Found 1 entries to copy: pty.node
+2025-12-23 12:39:43.184 [info] Found 1 entries to copy: rg
+2025-12-23 12:39:43.622 [info] Got Copilot token for ift3k
+2025-12-23 12:39:43.622 [info] Copilot Chat: 0.35.2, VS Code: 1.107.1
+2025-12-23 12:39:43.631 [info] activationBlocker from 'languageModelAccess' took for 476ms
+2025-12-23 12:39:43.745 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-23 12:39:43.745 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-12-23 12:39:43.757 [info] Registering default platform agent...
+2025-12-23 12:39:43.758 [info] [code-referencing] Public code references are enabled.
+2025-12-23 12:39:43.758 [info] activationBlocker from 'conversationFeature' took for 607ms
+2025-12-23 12:39:43.759 [info] GithubAvailableEmbeddingTypesManager: Got embeddings. Primary: metis-1024-I16-Binary. Deprecated: 
+2025-12-23 12:39:43.761 [info] WorkspaceChunkSearchService: using embedding type metis-1024-I16-Binary
+2025-12-23 12:39:43.985 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-23 12:39:44.502 [info] Fetched model metadata in 1339ms 84d2c562-8f37-4256-86f7-885b9ec418a6
+2025-12-23 12:39:44.791 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-23 12:39:44.792 [info] ccreq:5239d40a.copilotmd | markdown

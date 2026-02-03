@@ -1,0 +1,126 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "spacing": 4,
+    "exclusive": true,
+    "passthrough": false,
+    "gtk-layer-shell": true,
+
+    // --- MODULES LAYOUT ---
+    "modules-left": [
+        "hyprland/workspaces",
+        "hyprland/window"
+    ],
+    "modules-center": [
+        "clock"
+    ],
+    "modules-right": [
+        "mpris",
+        "network",
+        "cpu",
+        "memory",
+        "custom/brightness",
+        "pulseaudio",
+        "tray",
+        "custom/power"
+    ],
+
+    // --- HYPRLAND WORKSPACES (The 1-6 Setup) ---
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "on-click": "activate",
+        "persistent-workspaces": {
+            "1": [],
+            "2": [],
+            "3": [],
+            "4": [],
+            "5": [],
+            "6": []
+        },
+        "format": "{icon}  {name}",
+        "format-icons": {
+            "1": "",
+            "2": "", // The Kali Dragon
+            "3": "",
+            "4": "",
+            "5": "",
+            "6": "",
+            "default": ""
+        },
+        // We use a specific re-map to get the text labels back
+        // If you prefer the exact "1  Browsing" string logic:
+        "format": "{name} {icon}" 
+        // Note: Hyprland workspaces are usually just numbers. 
+        // We will style the visuals in CSS to make them look like buttons.
+    },
+
+    // --- WINDOW TITLE ---
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 50
+    },
+
+    // --- CLOCK ---
+    "clock": {
+        "format": " {:%I:%M %p   %a %d %b}",
+        "tooltip-format": "<tt>{calendar}</tt>"
+    },
+
+    // --- HARDWARE INFO ---
+    "cpu": {
+        "format": " {usage}%",
+        "interval": 2
+    },
+    "memory": {
+        "format": " {used:0.1f}Gi",
+        "interval": 2
+    },
+
+    // --- BRIGHTNESS (Using DDCUTIL or Brightnessctl) ---
+    "custom/brightness": {
+        "format": " {}%",
+        "exec": "~/.config/waybar/scripts/brightness_control.sh get",
+        "on-scroll-up": "~/.config/waybar/scripts/brightness_control.sh up",
+        "on-scroll-down": "~/.config/waybar/scripts/brightness_control.sh down",
+        "interval": 60,
+        "tooltip": false
+    },
+
+    // --- NETWORK ---
+    "network": {
+        "format-ethernet": " {bandwidthUpBits}  {bandwidthDownBits}",
+        "format-disconnected": "⚠ Disconnected",
+        "interval": 2
+    },
+
+    // --- AUDIO ---
+    "pulseaudio": {
+        "format": "{icon} {volume}%",
+        "format-muted": "  muted",
+        "format-icons": {
+            "headphone": "",
+            "default": [" ", " ", " "]
+        },
+        "on-click": "pavucontrol"
+    },
+
+    "mpris": {
+        "player": "spotify",
+        "format": "{player_icon} {dynamic}",
+        "status-icons": { "paused": "" },
+        "player-icons": { "default": "" }
+    },
+
+    "tray": {
+        "icon-size": 18,
+        "spacing": 10,
+        "show-passive-items": true
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "on-click": "wlogout"
+    }
+}

@@ -1,0 +1,10 @@
+2025-12-23 17:35:38.264 [info] Started local extension host with pid 12084.
+2025-12-23 17:35:38.797 [info] MCP Registry configured: https://api.mcp.github.com
+2025-12-23 17:35:38.863 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-12-23 17:35:39.465 [error] [Extension Host] (node:12084) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-12-23 17:35:39.465 [error] [Extension Host] (node:12084) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+2025-12-23 17:35:39.545 [error] chatParticipant must be declared in package.json: claude-code
+2025-12-23 17:35:40.839 [info] [perf] Render performance baseline is 18ms
+2025-12-23 17:35:44.941 [error] Failed to fetch MCP registry providers Server returned 404
+2025-12-23 17:35:54.582 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, chat.statusWidget.sku

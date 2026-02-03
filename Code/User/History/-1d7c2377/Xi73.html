@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penetration Testing Proposal - Everblue</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .header p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .meta-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 30px 40px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+        
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .meta-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #6c757d;
+            font-weight: 600;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+        
+        .meta-value {
+            font-size: 15px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            color: #1e3c72;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #2a5298;
+            font-weight: 600;
+        }
+        
+        .section-content {
+            font-size: 14px;
+            color: #495057;
+            line-height: 1.8;
+        }
+        
+        .scope-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        
+        .scope-table th {
+            background: #2a5298;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        
+        .scope-table td {
+            padding: 12px;
+            border-bottom: 1px solid #dee2e6;
+            font-size: 13px;
+        }
+        
+        .scope-table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .price-box {
+            background: #f8f9fa;
+            border-left: 4px solid #2a5298;
+            padding: 20px;
+            margin-top: 15px;
+        }
+        
+        .price-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            font-size: 14px;
+        }
+        
+        .price-item.total {
+            border-top: 2px solid #dee2e6;
+            margin-top: 10px;
+            padding-top: 15px;
+            font-weight: 600;
+            font-size: 16px;
+            color: #1e3c72;
+        }
+        
+        .credential-box {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 4px;
+            padding: 20px;
+            margin-top: 15px;
+        }
+        
+        .credential-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #856404;
+            margin-bottom: 12px;
+        }
+        
+        .credential-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .credential-list li {
+            padding: 6px 0;
+            font-size: 13px;
+            color: #856404;
+        }
+        
+        .credential-list li:before {
+            content: "▸ ";
+            color: #ffc107;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        
+        ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        
+        ul li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #495057;
+        }
+        
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        
+        .timeline-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            border-left: 3px solid #2a5298;
+        }
+        
+        .timeline-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #6c757d;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .timeline-value {
+            font-size: 14px;
+            color: #2c3e50;
+            font-weight: 500;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 25px 40px;
+            border-top: 2px solid #e9ecef;
+            text-align: center;
+            font-size: 12px;
+            color: #6c757d;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+            
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>2025 SOC 2 External Web Application Penetration Test</h1>
+            <p>Security Assessment Proposal</p>
+        </div>
+        
+        <div class="meta-info">
+            <div class="meta-item">
+                <span class="meta-label">Prepared For</span>
+                <span class="meta-value">Everblue Management Team / CTO</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Date</span>
+                <span class="meta-value">December 18, 2025</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Prepared By</span>
+                <span class="meta-value">Iftekharul Islam</span>
+            </div>
+            <div class="meta-item">
+                <span class="meta-label">Engagement Target</span>
+                <span class="meta-value">Completion by December 31, 2025</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">1. Executive Summary</h2>
+                <div class="section-content">
+                    This engagement delivers a formal external-only web application penetration test for Everblue's internet-facing assets, serving as critical evidence for your 2025 SOC 2 Compliance. The assessment validates controls under CC4.1 (Monitoring Activities) and CC7.1 (Vulnerability Management), using a Gray Box methodology to ensure thorough evaluation of internal access controls.
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">2. Project Scope</h2>
+                <div class="section-content">
+                    <table class="scope-table">
+                        <thead>
+                            <tr>
+                                <th>Application</th>
+                                <th>Platform</th>
+                                <th>Testing Duration</th>
+                                <th>Fee (USD)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>RWA (LMS)</strong></td>
+                                <td>Moodle-based LMS</td>
+                                <td>7 business days</td>
+                                <td>$450</td>
+                            </tr>
+                            <tr>
+                                <td><strong>V2 Homes / HEAR NC</strong></td>
+                                <td>Application Review Platform</td>
+                                <td>7 business days</td>
+                                <td>$450</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <p style="margin-top: 20px; font-weight: 600;">Testing Focus:</p>
+                    <ul>
+                        <li><strong>RWA (LMS):</strong> Authentication bypass, student/teacher isolation, plugin vulnerabilities</li>
+                        <li><strong>V2 Homes / HEAR NC:</strong> Business logic flaws, sensitive data exposure, RBAC validation</li>
+                    </ul>
+                    
+                    <p style="margin-top: 20px; font-weight: 600;">Exclusions:</p>
+                    <ul>
+                        <li>Denial of Service (DoS/DDoS) testing</li>
+                        <li>Physical security or social engineering</li>
+                        <li>Volumetric network layer stress testing</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">3. Methodology & Approach</h2>
+                <div class="section-content">
+                    Testing follows OWASP Top 10 (2025) baseline and OSSTMM standards:
+                    
+                    <p style="margin-top: 15px; font-weight: 600;">Phase 1: Reconnaissance & Infrastructure Review</p>
+                    <ul>
+                        <li>TLS/SSL configuration validation (Ciphers, HSTS)</li>
+                        <li>DNS and service discovery for scoped domains</li>
+                        <li>Server-side header analysis and version fingerprinting</li>
+                    </ul>
+                    
+                    <p style="margin-top: 15px; font-weight: 600;">Phase 2: Gray Box Application Testing</p>
+                    <ul>
+                        <li>Access Control Validation: IDOR, Vertical/Horizontal privilege escalation</li>
+                        <li>Injection Attacks: SQLi, XSS, Command Injection</li>
+                        <li>Moodle-Specific Review: Configuration, plugins, API endpoints</li>
+                        <li>Session Management: Token entropy, timeout settings, secure cookies</li>
+                    </ul>
+                    
+                    <p style="margin-top: 15px; font-weight: 600;">Phase 3: SOC 2 Evidence Capture</p>
+                    <ul>
+                        <li>Execution logs with timestamps and scan configurations</li>
+                        <li>Visual evidence: Screenshots of exploits and control validations</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">4. Required Credentials & Access</h2>
+                <div class="section-content">
+                    <div class="credential-box">
+                        <div class="credential-title">Please provide the following for each application:</div>
+                        <ul class="credential-list">
+                            <li><strong>Standard User Account:</strong> Username and password for regular user access</li>
+                            <li><strong>Administrative Account:</strong> Username and password for admin/privileged access</li>
+                            <li><strong>Teacher/Instructor Account (RWA only):</strong> Mid-tier privilege account</li>
+                            <li><strong>API Keys/Tokens:</strong> If applications use API authentication</li>
+                            <li><strong>Postman Collections:</strong> Any available API documentation or collections</li>
+                            <li><strong>Environment Details:</strong> Base URLs, staging/production endpoints</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">5. Deliverables for SOC 2 Audit</h2>
+                <div class="section-content">
+                    <ul>
+                        <li><strong>Executive Summary:</strong> High-level security posture and risk profile</li>
+                        <li><strong>Detailed Technical Report:</strong> Vulnerabilities by severity with reproducible remediation steps</li>
+                        <li><strong>TSC Mapping:</strong> Findings mapped to SOC 2 Trust Services Criteria</li>
+                        <li><strong>Remediation & Retest Documentation:</strong> Confirmation of High/Critical issue closure</li>
+                        <li><strong>Evidence Artifacts:</strong> Dated screenshots and tool outputs</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">6. Timeline & Logistics</h2>
+                <div class="section-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-label">Start Date</div>
+                            <div class="timeline-value">Upon Approval</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-label">Testing Duration</div>
+                            <div class="timeline-value">7 days per application</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-label">Draft Report</div>
+                            <div class="timeline-value">Within 3 days post-testing</div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-label">Final Report</div>
+                            <div class="timeline-value">By December 31, 2025</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">7. Investment</h2>
+                <div class="section-content">
+                    <div class="price-box">
+                        <div class="price-item">
+                            <span>RWA (LMS) Penetration Test</span>
+                            <span>$450 USD</span>
+                        </div>
+                        <div class="price-item">
+                            <span>V2 Homes / HEAR NC Penetration Test</span>
+                            <span>$450 USD</span>
+                        </div>
+                        <div class="price-item total">
+                            <span>Total Project Investment</span>
+                            <span>$900 USD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            This proposal remains valid for 14 days. Upon approval, we will proceed with the formal Rules of Engagement (RoE) document and credential exchange.
+        </div>
+    </div>
+</body>
+</html>

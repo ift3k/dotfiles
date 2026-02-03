@@ -1,0 +1,5 @@
+2025-12-23 17:29:23.731 [info] update#setState idle
+2025-12-23 17:29:53.731 [info] update#setState checking for updates
+2025-12-23 17:29:53.792 [info] update#setState idle
+2025-12-23 17:32:59.683 [info] Extension host with pid 7072 exited with code: 0, signal: unknown.
+2025-12-23 17:32:59.711 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 7043]: crashed with code 15 and reason 'killed'

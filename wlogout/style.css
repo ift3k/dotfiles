@@ -1,0 +1,56 @@
+* {
+    background-image: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* The overlay background (Dark & Blurry) */
+window {
+    background-color: rgba(26, 27, 38, 0.85); /* Tokyo Night Dark */
+}
+
+/* The Buttons */
+button {
+    color: #c0caf5;
+    background-color: #24283b;
+    border: 2px solid #24283b;
+    border-radius: 15px;
+    margin: 10px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 25%;
+}
+
+/* Hover Effects */
+button:focus, button:active, button:hover {
+    background-color: #7aa2f7; /* Blue Highlight */
+    color: #1a1b26;
+    border-color: #7aa2f7;
+    outline-style: none;
+}
+
+/* --- MAP ICONS --- 
+   (Using standard wlogout icons included in the package) 
+*/
+#lock {
+    background-image: image(url("/usr/share/wlogout/icons/lock.png"));
+}
+
+#logout {
+    background-image: image(url("/usr/share/wlogout/icons/logout.png"));
+}
+
+#suspend {
+    background-image: image(url("/usr/share/wlogout/icons/suspend.png"));
+}
+#hibernate {
+    background-image: image(url("/usr/share/wlogout/icons/hibernate.png"));
+}
+#shutdown {
+    background-image: image(url("/usr/share/wlogout/icons/shutdown.png"));
+}
+
+#reboot {
+    background-image: image(url("/usr/share/wlogout/icons/reboot.png"));
+}

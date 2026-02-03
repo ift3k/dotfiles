@@ -1,0 +1,87 @@
+/* =============================================================================
+   GLOBAL FONT & RESET
+   ========================================================================== */
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "JetBrainsMono Nerd Font", "Lexend", "FontAwesome", sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    min-height: 0;
+}
+
+/* =============================================================================
+   MAIN BAR (Transparent / Glass)
+   ========================================================================== */
+window#waybar {
+    background-color: transparent;
+    color: #cdd6f4;
+    transition-property: background-color;
+    transition-duration: 0.5s;
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/* =============================================================================
+   WORKSPACES (Hyprland Native)
+   ========================================================================== */
+#workspaces button {
+    padding: 0px 12px;
+    margin: 4px 3px;
+    border-radius: 8px;
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    font-weight: 800;
+    transition: all 0.3s ease;
+}
+
+/* Active Workspace */
+#workspaces button.active {
+    background-color: #cba6f7; /* Purple */
+    color: #11111b;
+    min-width: 50px;
+}
+
+#workspaces button:hover {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}
+
+/* --- SPECIAL: RED TEAM WORKSPACE (Workspace 2) --- */
+/* In Hyprland, we target the specific button by child index or class if available.
+   Unfortunately, Hyprland CSS selectors are tricky for specific numbers.
+   Usually, it's safer to keep them all purple, BUT if you want the red,
+   we rely on the "urgent" state or standard active colors. */
+
+/* =============================================================================
+   RIGHT MODULES
+   ========================================================================== */
+#cpu, #memory, #clock, #pulseaudio, #network, #custom-brightness, #custom-power, #tray, #mpris {
+    padding: 0px 12px;
+    margin: 4px 3px;
+    border-radius: 8px;
+    background-color: #1e1e2e;
+    box-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+#cpu { color: #94e2d5; }
+#memory { color: #cba6f7; }
+#clock { color: #ff9e64; } /* Tokyo Night Orange */
+#pulseaudio { color: #b4befe; }
+#network { color: #f9e2af; }
+#custom-brightness { color: #f9e2af; }
+#custom-power { color: #f38ba8; padding-right: 14px; }
+#mpris { color: #a6e3a1; }
+#tray { background-color: #1e1e2e; }
+
+/* Tooltips */
+tooltip {
+    background: #11111b;
+    border: 1px solid #cba6f7;
+    border-radius: 12px;
+}
+tooltip label {
+    color: #cdd6f4;
+}
