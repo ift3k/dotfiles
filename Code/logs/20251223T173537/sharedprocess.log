@@ -1,8 +1,0 @@
-2025-12-23 17:35:38.476 [info] Marked extension as removed thehydeproject.wallbash-0.3.7
-2025-12-23 17:35:38.480 [info] Deleted marked for removal extension from disk thehydeproject.wallbash /home/kali/.vscode/extensions/thehydeproject.wallbash-0.3.7
-2025-12-23 17:37:40.482 [info] Getting Manifest... eliverlara.sweet-vscode-icons
-2025-12-23 17:37:41.382 [info] Installing extension: eliverlara.sweet-vscode-icons {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":true,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/kali/.vscode/extensions/extensions.json","path":"/home/kali/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.107.1","date":"2025-12-17T14:15:14.850Z"}}
-2025-12-23 17:37:45.043 [info] Extension signature verification result for eliverlara.sweet-vscode-icons: Success. Internal Code: 0. Executed: true. Duration: 567ms.
-2025-12-23 17:37:45.112 [info] Extracted extension to file:///home/kali/.vscode/extensions/eliverlara.sweet-vscode-icons-0.0.1: eliverlara.sweet-vscode-icons
-2025-12-23 17:37:45.117 [info] Renamed to /home/kali/.vscode/extensions/eliverlara.sweet-vscode-icons-0.0.1
-2025-12-23 17:37:45.127 [info] Extension installed successfully: eliverlara.sweet-vscode-icons vscode-userdata:/home/kali/.vscode/extensions/extensions.json
