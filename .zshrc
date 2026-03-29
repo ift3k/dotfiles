@@ -66,7 +66,7 @@ export PATH="$PATH:/home/kali/.local/bin"
 export LLM_API_BASE="https://open.bigmodel.cn/api/paas/v4/"
 
 # 2. Your Specific Zhipu Key
-export LLM_API_KEY="babd817e24434ccabd3c7d55e1973c0f.4qvwtxgLzgZIEP7W3Z_DJIOg"
+export LLM_API_KEY="bad"
 
 # 3. Model: GLM-4 (Powerful) or GLM-4-Flash (Fast/Free tier)
 # We use the 'openai/' prefix so Strix knows how to talk to it.
@@ -78,7 +78,7 @@ export PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=$(which google-chrome)
 
 # Claude Code + OpenRouter
 export ANTHROPIC_BASE_URL="https://openrouter.ai/api"
-export ANTHROPIC_AUTH_TOKEN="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"
+export ANTHROPIC_AUTH_TOKEN="sk-or-v1-"
 export ANTHROPIC_API_KEY=""
 export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 export ANTHROPIC_MODEL="stepfun/step-3.5-flash"
